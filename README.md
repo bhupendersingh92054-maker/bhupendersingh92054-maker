@@ -138,7 +138,7 @@ React.js JavaScript Tailwind CSS REST APIs
 Modern developer portfolio showcasing my projects, technical skills and development experience.
 
 🌐 Portfolio:
-https://bhupenderportfolioo.netlify.app/
+https://akshay.sbs
 
 🧠 Currently Learning & Improving
 📚 Data Structures & Algorithms
